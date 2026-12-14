@@ -13,11 +13,12 @@
     $stock = [];
     // $produit = ['libelle' => 'produit 1 ', 'prix' => rand(1000, 10000), 'qte' => rand(0, 100), 'image' => "https://picsum.org/800/600.jpg"];
     for ($i = 0; $i < 10; $i++) {
-        $stock[] = ['libelle' => "produit $i", 'prix' => rand(1000, 10000), 'qte' => rand(0, 100), 'image' => "images/".rand(1,3).".jpg"];
+        $stock[] = ['libelle' => "produit $i", 'prix' => rand(1000, 10000), 'qte' => rand(0, 100),
+         'image' => "images/".rand(1,3).".jpg"];
         ;
     }
 
-    $age=20;
+    // $age=20;
     // var_dump($age);
     // var_dump($stock);
 // print_r($stock); // pour afficher des tableau (brut raw)

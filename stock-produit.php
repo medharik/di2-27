@@ -6,7 +6,7 @@ $acer=['libelle'=>'acer ac 30','prix'=>3000,'qtestock'=>6];
 $sony=['libelle'=>'sony vaio  30','prix'=>9000,'qtestock'=>60];
 
 //tableau indexe
-$produits=[0=>$hp,1=>$dell,2=>$acer,$sony];
+$produits=[$hp,$dell,$acer,$sony];
 
 for($i=4;$i<100;$i++){
 
